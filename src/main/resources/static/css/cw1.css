@@ -1,0 +1,24 @@
+body {
+    background-color: #d4f8d4; /* Light green background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Nunito', sans-serif;
+}
+
+.message-box {
+    background-color: white;
+    color: #333;
+    font-size: 2.5rem;
+    font-weight: bold;
+    padding: 40px 60px;
+    border-radius: 20px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s ease;
+}
+
+.message-box:hover {
+    background-color: #f1fff1; /* Slight color change on hover */
+}
